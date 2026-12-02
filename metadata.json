@@ -1,0 +1,6 @@
+{
+  "name": "멸망한 인류의 최후요람 — 공식 세계관 및 게임 데이터베이스",
+  "description": "2076년 인류 멸망 이후 미지의 은하계로 도약한 최후의 우주전함 충무공함의 공식 세계관 아카이브 및 전략 가이드 데이터베이스.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
